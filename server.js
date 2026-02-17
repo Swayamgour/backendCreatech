@@ -79,6 +79,7 @@ app.get("/", (req, res) => {
 
 // Alternatively, you can send JSON
 app.get("/api", (req, res) => {
+    
     res.json({
         message: "Welcome to Construction Management API",
         version: "1.0.0"
